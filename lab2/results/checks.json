@@ -1,0 +1,321 @@
+{
+  "base": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "donor_balance": 0.0,
+      "recipient_balance": 0.0,
+      "capacity": 0.0,
+      "forbidden": 0.0,
+      "objective": 1.1368683772161603e-13
+    },
+    "objective": 723.0549999999998,
+    "donor_outflow": [
+      30.0,
+      35.0,
+      25.0,
+      30.0
+    ],
+    "recipient_inflow": [
+      18.0,
+      22.0,
+      20.0,
+      16.0,
+      24.0,
+      20.0
+    ],
+    "arc_slack": [
+      [
+        0.0,
+        0.0,
+        30.0,
+        30.0,
+        0.0,
+        0.0
+      ],
+      [
+        27.0,
+        6.0,
+        0.0,
+        14.0,
+        30.0,
+        30.0
+      ],
+      [
+        0.0,
+        24.0,
+        0.0,
+        0.0,
+        30.0,
+        28.0
+      ],
+      [
+        27.0,
+        30.0,
+        27.0,
+        30.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "capacity": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "donor_balance": 0.0,
+      "recipient_balance": 0.0,
+      "capacity": 0.0,
+      "forbidden": 0.0,
+      "objective": 0.0
+    },
+    "objective": 746.6824,
+    "donor_outflow": [
+      30.0,
+      35.0,
+      25.0,
+      30.0
+    ],
+    "recipient_inflow": [
+      18.0,
+      22.0,
+      20.0,
+      16.0,
+      24.0,
+      20.0
+    ],
+    "arc_slack": [
+      [
+        0.0,
+        0.0,
+        30.0,
+        30.0,
+        0.0,
+        0.0
+      ],
+      [
+        30.0,
+        7.799999999999997,
+        0.0,
+        14.0,
+        25.200000000000003,
+        30.0
+      ],
+      [
+        0.0,
+        24.0,
+        0.0,
+        0.0,
+        30.0,
+        28.0
+      ],
+      [
+        24.0,
+        28.200000000000003,
+        27.0,
+        30.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "failure": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "donor_balance": 0.0,
+      "recipient_balance": 0.0,
+      "capacity": 0.0,
+      "forbidden": 0.0,
+      "objective": 0.0
+    },
+    "objective": 841.441,
+    "donor_outflow": [
+      30.0,
+      35.0,
+      25.0,
+      30.0
+    ],
+    "recipient_inflow": [
+      18.0,
+      22.0,
+      20.0,
+      16.0,
+      24.0,
+      20.0
+    ],
+    "arc_slack": [
+      [
+        0.0,
+        0.0,
+        30.0,
+        30.0,
+        0.0,
+        0.0
+      ],
+      [
+        30.0,
+        22.0,
+        0.0,
+        19.0,
+        6.0,
+        30.0
+      ],
+      [
+        0.0,
+        24.0,
+        0.0,
+        0.0,
+        30.0,
+        28.0
+      ],
+      [
+        24.0,
+        14.0,
+        27.0,
+        25.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "demand": {
+    "total_supply": 120.0,
+    "total_demand": 144.0,
+    "deficit": 24.0,
+    "proven_infeasible": true
+  },
+  "greedy": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "donor_balance": 0.0,
+      "recipient_balance": 0.0,
+      "capacity": 0.0,
+      "forbidden": 0.0,
+      "objective": 0.0
+    },
+    "objective": 735.3010000000002,
+    "donor_outflow": [
+      30.0,
+      35.0,
+      25.0,
+      30.0
+    ],
+    "recipient_inflow": [
+      18.0,
+      22.0,
+      20.0,
+      16.0,
+      24.0,
+      20.0
+    ],
+    "arc_slack": [
+      [
+        0.0,
+        0.0,
+        30.0,
+        24.0,
+        0.0,
+        6.0
+      ],
+      [
+        24.0,
+        0.0,
+        0.0,
+        23.0,
+        30.0,
+        30.0
+      ],
+      [
+        0.0,
+        30.0,
+        0.0,
+        0.0,
+        30.0,
+        22.0
+      ],
+      [
+        30.0,
+        30.0,
+        27.0,
+        27.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "shadow_probe": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "donor_balance": 0.0,
+      "recipient_balance": 0.0,
+      "capacity": 0.0,
+      "forbidden": 0.0,
+      "objective": 1.1368683772161603e-13
+    },
+    "objective": 722.9851000000001,
+    "donor_outflow": [
+      30.0,
+      35.0,
+      25.0,
+      30.0
+    ],
+    "recipient_inflow": [
+      18.0,
+      22.0,
+      20.0,
+      16.0,
+      24.0,
+      20.0
+    ],
+    "arc_slack": [
+      [
+        0.0,
+        0.0,
+        30.0,
+        30.0,
+        0.0,
+        0.00999999999999801
+      ],
+      [
+        27.009999999999998,
+        5.990000000000002,
+        0.0,
+        14.0,
+        30.0,
+        30.0
+      ],
+      [
+        0.0,
+        24.009999999999998,
+        0.0,
+        0.0,
+        30.0,
+        27.990000000000002
+      ],
+      [
+        27.0,
+        30.0,
+        27.0,
+        30.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "shadow_price_comparison": {
+      "donor": "Д1",
+      "recipient": "Р1",
+      "capacity_change": 0.01,
+      "shadow_price": -6.989999999999998,
+      "predicted_cost_change": -0.06989999999999999,
+      "actual_cost_change": -0.06989999999996144
+    }
+  }
+}

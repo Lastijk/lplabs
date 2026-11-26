@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "highs": "1.16.0",
+  "packages": {
+    "highspy": "1.16.0",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "networkx": "3.7"
+  }
+}

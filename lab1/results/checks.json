@@ -1,0 +1,112 @@
+{
+  "base": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "demand": 2.842170943040401e-14,
+      "stock": 1.7763568394002505e-15,
+      "cutting": 0.0,
+      "objective": 4.547473508864641e-13
+    },
+    "objective_mm": 2454.0983606557375,
+    "produced": [
+      21.00000000000003,
+      22.999999999999996,
+      22.999999999999996,
+      23.0,
+      28.000000000000004,
+      27.0
+    ],
+    "used": [
+      0.0,
+      6.999999999999999,
+      9.999999999999998,
+      13.000000000000002,
+      9.950819672131148
+    ],
+    "zero_variables": 648,
+    "variables": 657,
+    "material_balance_mm": 3.3651303965598345e-11
+  },
+  "deficit": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "demand": 3.552713678800501e-14,
+      "stock": 3.552713678800501e-15,
+      "cutting": 0.0,
+      "objective": 0.0
+    },
+    "objective_mm": 2488.5245901639346,
+    "produced": [
+      21.000000000000036,
+      23.000000000000007,
+      22.999999999999986,
+      23.0,
+      28.0,
+      27.000000000000004
+    ],
+    "used": [
+      0.0,
+      5.600000000000001,
+      10.000000000000004,
+      12.999999999999998,
+      10.93770491803279
+    ],
+    "zero_variables": 648,
+    "variables": 657,
+    "material_balance_mm": -6.366462912410498e-12,
+    "shadow_price_comparison": {
+      "stock": "T2",
+      "stock_change": -1.3999999999999995,
+      "shadow_price": -24.59016393442623,
+      "predicted_change_mm": 34.426229508196705,
+      "actual_change_mm": 34.426229508196684
+    }
+  },
+  "stress": {
+    "required_mm": 205230.0,
+    "available_mm": 168800.0,
+    "deficit_mm": 36430.0,
+    "proven_infeasible": true
+  },
+  "shadow_probe": {
+    "passed": true,
+    "tolerance": 1e-07,
+    "violations": {
+      "nonnegative": 0.0,
+      "demand": 2.1316282072803006e-14,
+      "stock": 8.881784197001252e-16,
+      "cutting": 0.0,
+      "objective": 0.0
+    },
+    "objective_mm": 2453.8524590163934,
+    "produced": [
+      21.00000000000002,
+      23.000000000000004,
+      22.999999999999993,
+      23.0,
+      28.000000000000004,
+      27.0
+    ],
+    "used": [
+      0.0,
+      7.010000000000001,
+      10.0,
+      12.999999999999998,
+      9.94377049180328
+    ],
+    "zero_variables": 648,
+    "variables": 657,
+    "material_balance_mm": 3.728928277269006e-11,
+    "shadow_price_comparison": {
+      "stock": "T2",
+      "stock_change": 0.01,
+      "shadow_price": -24.59016393442623,
+      "predicted_change_mm": -0.2459016393442623,
+      "actual_change_mm": -0.24590163934453813
+    }
+  }
+}

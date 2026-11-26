@@ -1,0 +1,29 @@
+{
+  "status": "Infeasible",
+  "seconds": 0.0008108000038191676,
+  "solver_seconds": 0.0005852000031154603,
+  "objective": null,
+  "x": null,
+  "dual": null,
+  "reduced_cost": null,
+  "iterations": 10,
+  "branch_gap": null,
+  "dual_bound": null,
+  "nodes": null,
+  "variables": 24,
+  "constraints": 10,
+  "options": {
+    "log_file": "logs/demand.log",
+    "log_to_console": false,
+    "output_flag": true,
+    "presolve": "on",
+    "threads": 1,
+    "random_seed": 10214,
+    "time_limit": 30.0,
+    "primal_feasibility_tolerance": 1e-09,
+    "dual_feasibility_tolerance": 1e-09,
+    "mip_feasibility_tolerance": 1e-09,
+    "mip_rel_gap": 1e-08,
+    "solver": "simplex"
+  }
+}

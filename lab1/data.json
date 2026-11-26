@@ -1,0 +1,64 @@
+{
+  "kerf_mm": 5,
+  "stock": [
+    {
+      "id": "T1",
+      "length_mm": 3000,
+      "available": 6
+    },
+    {
+      "id": "T2",
+      "length_mm": 3500,
+      "available": 7
+    },
+    {
+      "id": "T3",
+      "length_mm": 4000,
+      "available": 10
+    },
+    {
+      "id": "T4",
+      "length_mm": 4500,
+      "available": 13
+    },
+    {
+      "id": "T5",
+      "length_mm": 5000,
+      "available": 14
+    }
+  ],
+  "orders": [
+    {
+      "id": "P1",
+      "length_mm": 650,
+      "demand": 21
+    },
+    {
+      "id": "P2",
+      "length_mm": 800,
+      "demand": 23
+    },
+    {
+      "id": "P3",
+      "length_mm": 1050,
+      "demand": 23
+    },
+    {
+      "id": "P4",
+      "length_mm": 1200,
+      "demand": 23
+    },
+    {
+      "id": "P5",
+      "length_mm": 1450,
+      "demand": 28
+    },
+    {
+      "id": "P6",
+      "length_mm": 1700,
+      "demand": 27
+    }
+  ],
+  "generation": "Длины и доли запасов заданы явно. Спрос: default_rng(seed).integers(18,30,6). Запас каждого типа: ceil(1.18*суммарная потребность с пропилом*доля/длина).",
+  "seed": 10214
+}
