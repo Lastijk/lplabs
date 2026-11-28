@@ -1,0 +1,60 @@
+MIP has 32 rows; 128 cols; 376 nonzeros; 128 integer variables (128 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+06]
+  Cost    [1e+00, 6e+01]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+02]
+Presolving model
+32 rows, 128 cols, 376 nonzeros 0s
+32 rows, 128 cols, 376 nonzeros 0s
+Presolve reductions: rows 32(-0); columns 128(-0); nonzeros 376(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   32 rows
+   128 cols (128 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   376 nonzeros
+   Thread count: 8 available cores, 16 logical processors, using up to 1 workers across 1 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   -inf            159                Large        0      0      0         0     0.0s
+         0       0         0   0.00%   64.83333333     159               59.22%        0      0      5        23     0.0s
+
+70.3% inactive integer columns, restarting
+Model after restart has 9 rows, 8 cols (8 bin., 0 int., 0 impl., 0 cont., 0 dom.fix.), and 24 nonzeros
+
+         0       0         0   0.00%   153.3989051     159                3.52%        0      0      0        42     0.0s
+         1       0         1 100.00%   159             159                0.00%        0      0      0        51     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      159
+  Dual bound        159
+  Gap               0% (tolerance: 0%)
+  P-D integral      0.02
+  Solution status   feasible
+                    159 (objective)
+  Timing            0.03
+                    0.00 (Presolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [2]
+                    0.03 (Solve)
+                        MIP    time [calls] = 0.03 [1]
+                        subMIP time [calls] = 0.00 [1]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [2]
+  Max sub-MIP depth 2
+  Nodes             1
+  Repair LPs        0
+  LP iterations     51
+                    0 (strong br.)
+                    11 (separation)
+                    8 (heuristics)
